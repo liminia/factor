@@ -20,37 +20,82 @@
 
 **English**
 
-LIMI Factor is a free, lightweight, browser-based invoice generator designed for Persian-speaking users. It allows you to create professional sales invoices and proforma invoices with automatic calculations, Jalali calendar support, and multiple export formats.
+LIMI Factor is a free, lightweight, browser-based invoice generator designed for creating professional sales invoices and proforma invoices.
 
-No registration, installation, or user account is required.
+With support for the Jalali calendar, automatic calculations, customizable invoice details, and multiple export formats, it provides a simple and practical solution for preparing invoices without installing additional software.
+
+No registration or user account is required.
 
 **فارسی**
 
-فاکتور ساز LIMI یک ابزار آنلاین، رایگان و سبک برای ساخت و صدور فاکتور فروش و پیش‌فاکتور است. این ابزار با پشتیبانی از تاریخ شمسی، محاسبات خودکار و قالب‌های متنوع، امکان ساخت فاکتورهای حرفه‌ای را بدون نیاز به ثبت‌نام یا نصب نرم‌افزار فراهم می‌کند.
+فاکتور ساز لیمی یک ابزار آنلاین، رایگان و سبک برای طراحی و صدور فاکتور فروش و پیش‌فاکتور است.
+
+این ابزار با پشتیبانی از تقویم شمسی، محاسبات خودکار، امکان مدیریت جزئیات فاکتور و دریافت خروجی در قالب‌های مختلف، فرایند ساخت فاکتورهای حرفه‌ای را ساده‌تر می‌کند.
+
+برای استفاده از برنامه نیازی به ثبت‌نام، ایجاد حساب کاربری یا نصب نرم‌افزار نیست.
 
 ## ✨ Features | امکانات
 
 | Feature | قابلیت |
 |---|---|
-| 🧾 Sales & Proforma Invoices | صدور فاکتور فروش و پیش‌فاکتور |
+| 🧾 Sales Invoices | صدور فاکتور فروش |
+| 📋 Proforma Invoices | صدور پیش‌فاکتور |
 | 📅 Jalali Calendar | پشتیبانی از تقویم شمسی |
 | 📄 A4 Portrait & Landscape | قالب عمودی و افقی A4 |
-| 👤 Seller & Buyer Details | اطلاعات کامل فروشنده و خریدار |
+| 👤 Seller & Buyer Details | ثبت اطلاعات فروشنده و خریدار |
 | ➕ Dynamic Invoice Items | افزودن و مدیریت اقلام فاکتور |
-| 🏷️ Item Codes & Discounts | کد کالا و تخفیف سطری |
-| 🧮 Automatic Calculations | محاسبه خودکار جمع، تخفیف و مالیات |
+| 🏷️ Item Codes | ثبت کد کالا و مشخصات اقلام |
+| 💸 Item Discounts | اعمال تخفیف برای هر ردیف |
+| 🧮 Automatic Calculations | محاسبه خودکار مبالغ و جمع فاکتور |
 | 💰 Rial & Toman Support | پشتیبانی از ریال و تومان |
-| 🖊️ Stamp & Signature | محل مهر و امضا |
+| 🖊️ Stamp & Signature | محل درج مهر و امضا |
 | 👀 Live Preview | پیش‌نمایش زنده فاکتور |
-| 📥 Multiple Export Formats | خروجی PDF، PNG و Excel |
+| 📥 PDF Export | دریافت خروجی PDF |
+| 🖼️ PNG Export | دریافت خروجی تصویری PNG |
+| 📊 Excel Export | دریافت خروجی Excel |
 | 💾 Local Data Storage | ذخیره اطلاعات در مرورگر |
 | ↩️ Undo Function | امکان بازگردانی اطلاعات پاک‌شده |
 
+## 📐 Invoice Templates | قالب‌های فاکتور
+
+LIMI Factor supports different A4 layouts to fit various invoice requirements.
+
+**قالب‌های قابل استفاده**
+
+- A4 Portrait
+- A4 Landscape
+
+## 📦 Export Options | تنظیمات خروجی
+
+Export your invoices in multiple formats for printing, sharing, or further editing.
+
+**English**
+
+- PDF for printing and sharing.
+- PNG for image-based sharing.
+- Excel for spreadsheet-based usage.
+
+**فارسی**
+
+- خروجی PDF برای چاپ و اشتراک‌گذاری
+- خروجی PNG برای استفاده به‌صورت تصویر
+- خروجی Excel برای استفاده در صفحات گسترده
+
+## 🔐 Privacy | حریم خصوصی
+
+**English**
+
+Invoice information is stored locally in the user's browser. LIMI Factor does not require registration or a user account, and invoice data is not sent to a remote account-based service.
+
+**فارسی**
+
+اطلاعات فاکتورها به‌صورت محلی در مرورگر کاربر ذخیره می‌شوند. برای استفاده از برنامه نیازی به ثبت‌نام یا ایجاد حساب کاربری نیست و اطلاعات فاکتورها به یک سرویس حساب کاربری آنلاین ارسال نمی‌شوند.
+
 ## 🚀 Live Demo | نسخه آنلاین
 
-Try it now — no installation required!
+Create and manage your invoices directly in your browser — no installation required.
 
-همین حالا بدون نیاز به نصب یا ثبت‌نام از ابزار استفاده کنید.
+فاکتورهای خود را مستقیماً در مرورگر طراحی و مدیریت کنید؛ بدون نیاز به نصب نرم‌افزار.
 
 <p align="center">
   <a href="https://liminia.github.io/factor/">
@@ -58,27 +103,24 @@ Try it now — no installation required!
   </a>
 </p>
 
-🔗 https://liminia.github.io/factor/
+🔗 [https://liminia.github.io/factor/](https://liminia.github.io/factor/)
 
-## 🔐 Privacy | حریم خصوصی
+## 🛠️ Technology | تکنولوژی
 
-**English**
-
-Invoice data is stored locally in the user's browser. LIMI Factor does not require an account or registration to use its features.
-
-**فارسی**
-
-اطلاعات فاکتورها در مرورگر و روی دستگاه کاربر ذخیره می‌شوند. برای استفاده از امکانات برنامه نیازی به ایجاد حساب کاربری یا ثبت‌نام نیست.
-
-## 🛠️ Deployment | میزبانی
-
-Hosted on **GitHub Pages**.
-
-این پروژه از طریق سرویس GitHub Pages منتشر شده است.
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Browser Storage
+- PDF Export
+- PNG Export
+- Excel Export
+- GitHub Pages
 
 ## 👨‍💻 Author | سازنده
 
 **Liminia**
+
+---
 
 <p align="center">
   Made with ❤️ by <a href="https://github.com/liminia">Liminia</a>
