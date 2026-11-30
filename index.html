@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1d4ed8">
-<meta name="description" content="فاکتور ساز LIMI — صدور آنی فاکتور فروش و پیش‌فاکتور روی A4 با محاسبه خودکار، خروجی PDF، PNG و اکسل">
+<meta name="description" content="فاکتور ساز LIMI — صدور آنی فاکتور فروش و پیش‌فاکتور روی A4 با دستیار هوشمند صوتی/متنی، محاسبه خودکار، خروجی PDF، PNG و اکسل">
 <title>فاکتور ساز LIMI | صدور آنی فاکتور</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Cpath d='M20 14h24v36l-4-3-4 3-4-3-4 3-4-3-4 3Z' fill='white'/%3E%3Cpath d='M25 24h14M25 31h14M25 38h8' stroke='%231d4ed8' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
@@ -98,6 +98,7 @@ input,select,textarea{font-family:inherit;color:var(--ink)}
 .btn-danger{background:linear-gradient(180deg,#ef4444,var(--danger));color:#fff;box-shadow:0 2px 8px -2px rgba(220,38,38,.45)}
 .btn-danger:hover{box-shadow:0 5px 14px -3px rgba(220,38,38,.5)}
 .btn.is-busy{opacity:.75;pointer-events:none}
+.btn-sm{height:32px;padding:0 11px;font-size:12px;border-radius:8px}
 .iconbtn{
   width:32px;height:32px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;
   color:var(--muted);border:1px solid transparent;transition:all .13s;flex-shrink:0;
@@ -173,7 +174,7 @@ input,select,textarea{font-family:inherit;color:var(--ink)}
 }
 .inp:hover,.sel:hover,.txa:hover{border-color:#a9bedd}
 .inp:focus,.sel:focus,.txa:focus{outline:none;border-color:var(--blue2);background:#fff;box-shadow:0 0 0 3px rgba(37,99,235,.13)}
-.inp::placeholder,.txa::placeholder{color:#9aa9c4;font-weight:400}
+.inp::placeholder,.txa::placeholder{color:#b9c5d9;font-weight:400;font-size:12.5px}
 .txa{height:auto;min-height:76px;padding:10px 12px;resize:vertical;line-height:1.8}
 .sel{
   appearance:none;-webkit-appearance:none;cursor:pointer;padding-inline-end:30px;
@@ -306,6 +307,68 @@ kbd{font-family:var(--font);font-size:10px;background:var(--surface);border:1px 
 .save-dot{width:7px;height:7px;border-radius:50%;background:var(--ok);flex-shrink:0;box-shadow:0 0 0 3px var(--ok-50)}
 .save-dot.pulse{animation:savePulse .8s ease}
 @keyframes savePulse{0%{box-shadow:0 0 0 0 rgba(14,159,110,.5)}100%{box-shadow:0 0 0 8px rgba(14,159,110,0)}}
+
+/* ================= AI assistant ================= */
+.ai-card{padding:0;overflow:hidden;border-color:#bcd0f2;background:linear-gradient(180deg,#f3f7ff 0%,#fff 70%);position:relative}
+.ai-card::before{content:"";position:absolute;top:0;right:0;left:0;height:3px;background:linear-gradient(90deg,#1e3a8a,#2563eb,#0284c7,#0e9f6e)}
+.ai-head{display:flex;align-items:center;gap:10px;padding:13px 14px 10px}
+.ai-ico{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#2563eb,#0284c7);color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 10px -3px rgba(37,99,235,.5)}
+.ai-title{flex:1;min-width:0}
+.ai-title b{display:block;font-size:13.5px;font-weight:800;color:var(--deep)}
+.ai-title span{display:block;font-size:10.5px;color:var(--muted);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ai-title span.busy{color:var(--blue)}
+.ai-title span.err{color:var(--danger)}
+.ai-title span.rec{color:var(--danger);font-weight:700}
+.ai-key-dot{width:9px;height:9px;border-radius:50%;background:#cbd5e1;flex-shrink:0;box-shadow:0 0 0 3px #eef2f7}
+.ai-key-dot.ok{background:var(--ok);box-shadow:0 0 0 3px var(--ok-50)}
+.ai-key-dot.off{background:#d97706;box-shadow:0 0 0 3px var(--warn-50)}
+.ai-head .iconbtn{width:30px;height:30px}
+.ai-head .iconbtn.flip svg{transform:rotate(180deg)}
+.ai-keypanel{margin:0 14px 10px;padding:11px;border:1px solid var(--blue-100);border-radius:10px;background:var(--blue-50);animation:rise .25s ease}
+.ai-keypanel .lbl{margin-bottom:5px;display:block}
+.ai-keyrow{display:flex;gap:7px}
+.ai-keyrow .inp{flex:1;height:38px;font-size:13px;direction:ltr;text-align:left}
+.ai-keypanel .hint{margin-top:6px}
+.ai-usage{margin-top:7px;font-size:10.5px;font-weight:700;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:7px;padding:5px 9px;line-height:1.9}
+.ai-msgs{max-height:210px;overflow-y:auto;padding:4px 14px 8px;display:flex;flex-direction:column;gap:8px;scroll-behavior:smooth}
+.ai-msg{display:flex;flex-direction:column;max-width:92%;animation:msgIn .25s ease}
+@keyframes msgIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ai-msg.user{align-self:flex-start;align-items:flex-start}
+.ai-msg.bot,.ai-msg.err{align-self:flex-end;align-items:flex-end}
+.ai-bubble{padding:8px 12px;border-radius:12px;font-size:12.5px;line-height:1.9;font-weight:500;word-wrap:break-word;white-space:pre-wrap}
+.ai-msg.user .ai-bubble{background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;border-bottom-right-radius:4px;box-shadow:0 3px 8px -3px rgba(29,78,216,.4)}
+.ai-msg.bot .ai-bubble{background:#f1f5fb;border:1px solid var(--line);color:var(--ink2);border-bottom-left-radius:4px}
+.ai-msg.err .ai-bubble{background:var(--danger-50);border:1px solid #fecaca;color:#991b1b}
+.ai-meta{font-size:9.5px;color:var(--faint);margin-top:3px;padding:0 4px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.ai-meta .local{color:var(--ok);font-weight:800}
+.ai-vbadge{display:inline-flex;align-items:center;gap:3px;font-size:9.5px;opacity:.85;margin-bottom:2px}
+.ai-acts{display:flex;gap:6px;margin-top:5px}
+.ai-act{font-size:11px;font-weight:800;color:var(--blue);background:#fff;border:1px solid var(--blue-200);padding:4px 10px;border-radius:7px;transition:all .13s}
+.ai-act:hover{background:var(--blue-50)}
+.ai-act:active{transform:scale(.95)}
+.ai-typing{display:inline-flex;gap:4px;padding:10px 14px}
+.ai-typing i{width:6px;height:6px;border-radius:50%;background:#93b4f5;animation:blink 1.2s infinite}
+.ai-typing i:nth-child(2){animation-delay:.2s}.ai-typing i:nth-child(3){animation-delay:.4s}
+@keyframes blink{0%,80%,100%{opacity:.3;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
+.ai-quick{display:flex;gap:6px;overflow-x:auto;padding:2px 14px 8px;scrollbar-width:none}
+.ai-quick::-webkit-scrollbar{display:none}
+.ai-qchip{flex-shrink:0;font-size:10.5px;font-weight:600;color:var(--ink2);background:#fff;border:1px solid var(--line);padding:4px 10px;border-radius:99px;transition:all .13s}
+.ai-qchip:hover{border-color:var(--blue3);color:var(--blue);background:var(--blue-50)}
+.ai-inputrow{display:flex;gap:7px;padding:10px 14px 13px;border-top:1px solid var(--line);background:rgba(255,255,255,.7)}
+.ai-input{flex:1;min-width:0;height:42px}
+.ai-send{width:42px;height:42px;border-radius:10px;background:linear-gradient(180deg,#2563eb,#1d4ed8);color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 3px 8px -3px rgba(29,78,216,.5);transition:all .13s}
+.ai-send:hover{box-shadow:0 5px 12px -3px rgba(29,78,216,.6)}
+.ai-send:active{transform:scale(.93)}
+.ai-send:disabled{opacity:.5;pointer-events:none}
+.ai-send svg{transform:rotate(180deg)}
+.ai-mic{width:42px;height:42px;border-radius:10px;background:#fff;border:1px solid var(--line2);color:var(--ink2);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .15s;position:relative}
+.ai-mic:hover{border-color:var(--blue3);color:var(--blue);background:var(--blue-50)}
+.ai-mic:active{transform:scale(.93)}
+.ai-mic.recording{background:linear-gradient(180deg,#ef4444,#dc2626);border-color:#dc2626;color:#fff;animation:recPulse 1.4s ease infinite}
+.ai-mic:disabled{opacity:.5;pointer-events:none}
+@keyframes recPulse{0%,100%{box-shadow:0 0 0 0 rgba(220,38,38,.45)}50%{box-shadow:0 0 0 7px rgba(220,38,38,0)}}
+.ai-card.collapsed .ai-msgs,.ai-card.collapsed .ai-quick{display:none}
+.msg-preview{display:none}
 
 /* ---------- Preview ---------- */
 .preview{
@@ -563,7 +626,12 @@ kbd{font-family:var(--font);font-size:10px;background:var(--surface);border:1px 
   .tabs{display:flex}
   .layout{display:block;padding:12px 13px calc(var(--bar-h) + 46px + env(safe-area-inset-bottom));max-width:720px}
   .card{scroll-margin-top:calc(var(--header-h) + var(--tabs-h) + 14px);padding:15px}
+  .ai-card{padding:0}
+  .ai-msgs{max-height:170px}
   .inp,.sel,.txa{font-size:16px;height:44px}
+  .inp::placeholder,.txa::placeholder{font-size:13px}
+  .ai-input{font-size:16px}
+  .ai-keyrow .inp{font-size:16px}
   .item-grid .inp,.item-grid .sel{font-size:16px;height:42px}
   .preview{
     position:static;height:calc(100vh - var(--header-h) - var(--tabs-h) - var(--bar-h) - 30px);
@@ -575,6 +643,7 @@ kbd{font-family:var(--font);font-size:10px;background:var(--surface);border:1px 
   .toasts{bottom:calc(var(--bar-h) + 14px + env(safe-area-inset-bottom));left:14px;right:14px;max-width:none}
   .items-hint .kbd-hint{display:none}
   .editor{gap:12px}
+  .msg-preview{display:inline-flex}
 }
 @media (max-width:520px){
   .grid3{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -649,7 +718,44 @@ kbd{font-family:var(--font);font-size:10px;background:var(--surface);border:1px 
   <!-- ================= Editor ================= -->
   <section class="editor" id="paneEdit" aria-label="ویرایش فاکتور">
 
+    <!-- ================= AI Assistant (top of sidebar) ================= -->
+    <div class="card ai-card" id="card-ai">
+      <div class="ai-head">
+        <span class="ai-ico"><span class="ic" data-ico="bot" data-s="19"></span></span>
+        <div class="ai-title"><b>دستیار هوشمند فاکتور</b><span id="aiStatus">آماده — متن بنویسید یا صدا ضبط کنید</span></div>
+        <span class="ai-key-dot off" id="aiKeyDot" title="کلید API وارد نشده"></span>
+        <button type="button" class="iconbtn" data-ai="key" title="کلید Google AI Studio" aria-label="تنظیم کلید API"><span class="ic" data-ico="key" data-s="16"></span></button>
+        <button type="button" class="iconbtn" data-ai="collapse" id="aiCollapseBtn" title="جمع کردن گفتگو" aria-label="جمع کردن گفتگو"><span class="ic" data-ico="chev" data-s="16"></span></button>
+      </div>
+      <div class="ai-keypanel" id="aiKeyPanel" hidden>
+        <label class="lbl" for="aiKeyInput">کلید API گوگل AI Studio</label>
+        <div class="ai-keyrow">
+          <input class="inp" type="password" id="aiKeyInput" placeholder="AIza…" autocomplete="off" spellcheck="false">
+          <button type="button" class="btn btn-primary btn-sm" data-ai="key-save">ذخیره</button>
+          <button type="button" class="iconbtn danger" data-ai="key-clear" id="aiKeyClear" title="حذف کلید" aria-label="حذف کلید" hidden><span class="ic" data-ico="trash" data-s="15"></span></button>
+        </div>
+        <p class="hint">کلید فقط در مرورگر خودتان ذخیره می‌شود و مستقیم به Google ارسال می‌شود؛ در کد برنامه وجود ندارد.</p>
+        <div class="ai-usage" id="aiUsage"></div>
+      </div>
+      <div class="ai-msgs" id="aiMsgs" aria-live="polite"></div>
+      <div class="ai-quick" id="aiQuick">
+        <button type="button" class="ai-qchip" data-ai="quick" data-text="۲ عدد خودکار هر عدد ۵۰۰ هزار ریال اضافه کن">+ ۲ خودکار ۵۰۰ هزار ریال</button>
+        <button type="button" class="ai-qchip" data-ai="quick" data-text="دو تا کاغذ A4 کلا ۴۰ هزار تومان">۲ کاغذ کلاً ۴۰ هزار تومان</button>
+        <button type="button" class="ai-qchip" data-ai="quick" data-text="پیش فاکتور کن">پیش‌فاکتور کن</button>
+        <button type="button" class="ai-qchip" data-ai="quick" data-text="فاکتور رسمی کن">رسمی کن</button>
+        <button type="button" class="ai-qchip" data-ai="quick" data-text="مالیات ۱۰ درصد روشن کن">مالیات ۱۰٪</button>
+        <button type="button" class="ai-qchip" data-ai="quick" data-text="تخفیف کلی ۵ درصد بذار">تخفیف کلی ۵٪</button>
+        <button type="button" class="ai-qchip" data-ai="quick" data-text="خروجی اکسل">خروجی اکسل</button>
+      </div>
+      <div class="ai-inputrow">
+        <button type="button" class="ai-mic" id="aiMic" data-ai="mic" title="ضبط صدا" aria-label="ضبط صدا"><span class="ic" data-ico="mic" data-s="18"></span></button>
+        <input class="inp ai-input" id="aiInput" placeholder="مثلاً: ۳ عدد کاغذ A4 هر عدد ۲ میلیون ریال…" autocomplete="off">
+        <button type="button" class="ai-send" id="aiSend" data-ai="send" title="ارسال" aria-label="ارسال"><span class="ic" data-ico="send" data-s="17"></span></button>
+      </div>
+    </div>
+
     <div class="chips" id="chips">
+      <button type="button" class="chip" data-action="chip" data-target="#card-ai">دستیار</button>
       <button type="button" class="chip" data-action="chip" data-target="#card-dockind">نوع سند</button>
       <button type="button" class="chip" data-action="chip" data-target="#card-type">قالب فاکتور</button>
       <button type="button" class="chip" data-action="chip" data-target="#card-meta">اطلاعات فاکتور</button>
@@ -997,7 +1103,8 @@ kbd{font-family:var(--font);font-size:10px;background:var(--surface);border:1px 
 <script>
 'use strict';
 /* ================================================================
-   فاکتور ساز LIMI — Single-file invoice builder (A4 · PDF/PNG/Excel · Vazirmatn)
+   فاکتور ساز LIMI — Single-file invoice builder
+   A4 · PDF/PNG/Excel · Vazirmatn · AI assistant (voice + text)
    ================================================================ */
 
 /* ---------- Helpers ---------- */
@@ -1025,6 +1132,10 @@ const parseNum = v => {
 };
 const getPath = (o, p) => p.split('.').reduce((a, k) => (a == null ? a : a[k]), o);
 const setPath = (o, p, v) => { const ks = p.split('.'); const last = ks.pop(); ks.reduce((a, k) => a[k], o)[last] = v; };
+const lsGet = k => { try{ return localStorage.getItem(k); }catch(e){ return null; } };
+const lsSet = (k, v) => { try{ localStorage.setItem(k, v); return true; }catch(e){ return false; } };
+const lsDel = k => { try{ localStorage.removeItem(k); }catch(e){} };
+const has = v => v !== undefined && v !== null && v !== '';
 
 /* ---------- Icons ---------- */
 const ICO = {
@@ -1048,7 +1159,13 @@ const ICO = {
   percent:'<path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/>',
   note:'<path d="M15 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10l6-6V5a2 2 0 0 0-2-2Z"/><path d="M15 21v-6h6"/>',
   hash:'<path d="M4 9h16M4 15h16M10 3 8 21M16 3l-2 18"/>',
-  info:'<circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>'
+  info:'<circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>',
+  bot:'<rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V5"/><circle cx="12" cy="3.5" r="1.5"/><path d="M9 13h.01M15 13h.01M9 17h6"/>',
+  mic:'<rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"/>',
+  send:'<path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>',
+  key:'<circle cx="7.5" cy="15.5" r="4.5"/><path d="m11 12 9-9M17 6l3 3M14 9l3 3"/>',
+  stop:'<rect x="6" y="6" width="12" height="12" rx="2"/>',
+  chev:'<path d="m6 9 6 6 6-6"/>'
 };
 const icon = (n, s=18) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[n]||''}</svg>`;
 
@@ -2033,6 +2150,462 @@ function doSample(){
 }
 
 /* ================================================================
+   AI ASSISTANT — Google AI Studio (user key, browser-only)
+   Voice → transcribe once → text → command model (fallback chain)
+   All calculations & invoice logic stay in app code.
+   ================================================================ */
+const AI = {
+  key: lsGet('factoraaz.limi.ai.key') || '',
+  usage: (() => { try{ return JSON.parse(lsGet('factoraaz.limi.ai.usage') || '{"req":0,"in":0,"out":0}'); }catch(e){ return {req:0,in:0,out:0}; } })(),
+  cooldowns: {}, busy:false, recording:false, recorder:null, stream:null, chunks:[], recTimer:null, recStart:0, autoStop:null, pipe:{in:0,out:0},
+  models: ['gemini-3.5-flash-lite','gemini-3.1-flash-lite','gemini-2.5-flash-lite','gemini-3.8-flash','gemini-3.6-flash','gemini-4-hydrogen','gemma-418:11'],
+  transcribeModel: 'gemini-3.5-transcribe'
+};
+const AI_SYS = 'Parse Persian invoice requests to ONE JSON object. No math, no explanations. Fields (include only what user stated): action:create_invoice|add_items|update_item|remove_item|set_settings|set_party|set_meta|set_notes|export|load_sample|clear_invoice|clarify; doc_kind:sale|proforma (ONLY if user explicitly says پیش‌فاکتور or فاکتور فروش; default sale); format:simple|official (ONLY if user explicitly says رسمی/افقی or ساده/عمودی/عمومی; default simple); currency:rial|toman (ONLY for explicit currency switch request); price_currency:rial|toman = currency of the amounts user stated; vat_enabled,vat_percent,discount_percent,signatures; items:[{name,qty,price,total,unit,code,discount}]; item_index(1-based); party:seller|buyer with name,phone,econ,reg,postal,city,address; number,serial,payment; notes; export:pdf|png|excel; question(Persian, for clarify). Rules: output all numbers as digits; convert Persian number words (هزار=1000, میلیون=1000000, میلیارد=1e9; ۴۰ هزار=40000; دو و نیم میلیون=2500000). If user gives the TOTAL for a line (کلا/کلاً/جمعاً/روی هم/جمعش/همه با هم) put that amount in total, NOT price, and NEVER clarify about unit price then. If price kind is unspecified, treat amount as unit price. Clarify only when item name or amount is truly missing. ctx = current invoice items.';
+
+function aiStatus(text, mode){ const el = $('#aiStatus'); el.textContent = text; el.className = mode || ''; }
+function aiUsageSave(){ lsSet('factoraaz.limi.ai.usage', JSON.stringify(AI.usage)); }
+function aiUsageRender(){
+  const cooled = Object.values(AI.cooldowns).filter(t => t > Date.now()).length;
+  $('#aiUsage').innerHTML = `مصرف این مرورگر: <b>${faDigits(AI.usage.req)}</b> درخواست · <b>${money(AI.usage.in + AI.usage.out)}</b> توکن` + (cooled ? ` · ${faDigits(cooled)} مدل در کول‌داون` : '');
+}
+function aiKeyRender(){
+  const dot = $('#aiKeyDot');
+  dot.className = 'ai-key-dot ' + (AI.key ? 'ok' : 'off');
+  dot.title = AI.key ? 'کلید API ذخیره شده' : 'کلید API وارد نشده';
+  $('#aiKeyClear').hidden = !AI.key;
+  $('#aiKeyInput').value = AI.key;
+  aiUsageRender();
+}
+function aiLogUsage(model, data){
+  const um = (data && data.usageMetadata) || {};
+  const i = um.promptTokenCount || 0, o = um.candidatesTokenCount || 0;
+  AI.usage.req++; AI.usage.in += i; AI.usage.out += o; AI.usage.last = model;
+  AI.pipe.in += i; AI.pipe.out += o;
+  aiUsageSave(); aiUsageRender();
+}
+function aiMsg(role, html, opts = {}){
+  const box = $('#aiMsgs');
+  const el = document.createElement('div'); el.className = 'ai-msg ' + role;
+  let inner = '';
+  if (opts.voice) inner += `<span class="ai-vbadge">${icon('mic', 11)} پیام صوتی</span>`;
+  inner += `<div class="ai-bubble">${html}</div>`;
+  if (opts.meta) inner += `<div class="ai-meta">${opts.meta}</div>`;
+  el.innerHTML = inner;
+  if (opts.undo || opts.preview){
+    const acts = document.createElement('div'); acts.className = 'ai-acts';
+    if (opts.undo){ const b = document.createElement('button'); b.type = 'button'; b.className = 'ai-act'; b.textContent = 'بازگردانی'; b.addEventListener('click', () => { opts.undo(); b.disabled = true; b.textContent = 'بازگردانده شد'; }); acts.appendChild(b); }
+    if (opts.preview){ const b = document.createElement('button'); b.type = 'button'; b.className = 'ai-act msg-preview'; b.textContent = 'مشاهده فاکتور'; b.addEventListener('click', () => setTab('prev')); acts.appendChild(b); }
+    el.appendChild(acts);
+  }
+  box.appendChild(el); box.scrollTop = box.scrollHeight;
+  return el;
+}
+function aiTyping(){ const el = document.createElement('div'); el.className = 'ai-msg bot'; el.innerHTML = '<div class="ai-bubble ai-typing"><i></i><i></i><i></i></div>'; $('#aiMsgs').appendChild(el); $('#aiMsgs').scrollTop = $('#aiMsgs').scrollHeight; return el; }
+function aiSetBusy(on){ AI.busy = on; $('#aiSend').disabled = on; $('#aiMic').disabled = on && !AI.recording; $('#aiInput').disabled = on; }
+function extractJSON(s){
+  s = String(s || '').trim().replace(/^```(?:json)?/i, '').replace(/```$/, '');
+  const a = s.indexOf('{'), b = s.lastIndexOf('}');
+  if (a < 0 || b <= a) return null;
+  try{ return JSON.parse(s.slice(a, b + 1)); }catch(e){ return null; }
+}
+function classifyErr(status, err){
+  const msg = ((err && err.message) || '') + ' ' + ((err && err.status) || '');
+  if (/API key|API_KEY|PERMISSION_DENIED|UNAUTHENTICATED|permission/i.test(msg) || status === 401 || status === 403) return 'key';
+  if (status === 429 || /RESOURCE_EXHAUSTED|quota|rate.?limit/i.test(msg)) return 'quota';
+  if (status === 503 || status === 500 || /UNAVAILABLE|overloaded|INTERNAL/i.test(msg)) return 'overload';
+  if (status === 404 || /NOT_FOUND|not found/i.test(msg)) return 'notfound';
+  if (status === 400 && /responseMimeType|response_mime|schema|generationConfig|Unknown name/i.test(msg)) return 'schema';
+  return 'other';
+}
+async function geminiCall(model, body, timeoutMs){
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs || 25000);
+  try{
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': AI.key },
+      body: JSON.stringify(body),
+      signal: ctrl.signal
+    });
+    let data = null; try{ data = await res.json(); }catch(e){}
+    if (!res.ok){ const err = (data && data.error) || { message: 'HTTP ' + res.status }; return { ok:false, status:res.status, err }; }
+    aiLogUsage(model, data);
+    const text = (((data.candidates && data.candidates[0] && data.candidates[0].content && data.candidates[0].content.parts) || []).map(p => p.text || '').join('')).trim();
+    return { ok:true, text, data };
+  }catch(e){
+    return { ok:false, status:0, err:{ message: e.name === 'AbortError' ? 'timeout' : 'network' } };
+  }finally{ clearTimeout(timer); }
+}
+function coolModel(model, kind){
+  const ms = { quota:60000, overload:25000, notfound:600000, other:15000, network:10000 }[kind] || 15000;
+  AI.cooldowns[model] = Date.now() + ms; aiUsageRender();
+}
+function buildCtx(){
+  const lines = state.items.slice(0, 10).map((it, i) => `${i + 1}|${String(it.desc || '').slice(0, 22)}|${it.qty || 0}|${it.price || 0}`).join('\n');
+  return `ctx:doc=${state.docKind},fmt=${state.type},cur=${state.currency},vat=${state.vat.enabled ? state.vat.rate : 'off'},gd=${state.globalDiscount.enabled ? state.globalDiscount.rate : 'off'}\nitems:${state.items.length ? '\n' + lines : '-'}${state.items.length > 10 ? '\n…' : ''}`;
+}
+async function runCommandModel(text){
+  const maxOut = text.length > 90 ? 600 : text.length > 40 ? 450 : 280;
+  const baseBody = {
+    systemInstruction: { parts: [{ text: AI_SYS }] },
+    contents: [{ role: 'user', parts: [{ text: buildCtx() + '\nreq:' + text }] }],
+    generationConfig: { temperature: 0, maxOutputTokens: maxOut, responseMimeType: 'application/json' }
+  };
+  let lastKind = 'other', tried = 0;
+  for (const model of AI.models){
+    if ((AI.cooldowns[model] || 0) > Date.now()) continue;
+    tried++;
+    aiStatus('پردازش با ' + model + '…', 'busy');
+    let r = await geminiCall(model, baseBody, 25000);
+    if (!r.ok && classifyErr(r.status, r.err) === 'schema'){
+      const plain = clone(baseBody); delete plain.generationConfig.responseMimeType;
+      r = await geminiCall(model, plain, 25000);
+    }
+    if (r.ok){
+      const cmd = extractJSON(r.text);
+      if (cmd && cmd.action) return { cmd, model };
+      return { cmd: { action:'clarify', question:'متوجه درخواست نشدم؛ کمی واضح‌تر بگویید یا از نمونه‌های آماده استفاده کنید.' }, model };
+    }
+    const kind = classifyErr(r.status, r.err);
+    if (kind === 'key'){ const e = new Error('key'); e.kind = 'key'; throw e; }
+    coolModel(model, kind === 'schema' ? 'other' : kind); lastKind = kind;
+  }
+  if (!tried){
+    const waits = AI.models.map(m => AI.cooldowns[m] || 0).filter(t => t > Date.now());
+    const wait = Math.ceil((Math.min(...(waits.length ? waits : [Date.now() + 60000])) - Date.now()) / 1000);
+    const e = new Error('cooldown'); e.kind = 'cooldown'; e.wait = Math.max(wait, 1); throw e;
+  }
+  const e = new Error('all'); e.kind = lastKind; throw e;
+}
+async function transcribeAudio(blob){
+  const model = AI.transcribeModel;
+  if ((AI.cooldowns[model] || 0) > Date.now()){ const e = new Error('cooldown'); e.kind = 'cooldown'; e.wait = Math.ceil((AI.cooldowns[model] - Date.now()) / 1000); throw e; }
+  aiStatus('تبدیل صدا به متن…', 'busy');
+  const b64 = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(',')[1]); r.onerror = rej; r.readAsDataURL(blob); });
+  const body = { contents: [{ role:'user', parts: [{ text:'Transcribe exactly. Output only the raw Persian transcript.' }, { inlineData: { mimeType: blob.type || 'audio/webm', data: b64 } }] }], generationConfig: { temperature:0, maxOutputTokens:400 } };
+  const r = await geminiCall(model, body, 45000);
+  if (r.ok) return r.text;
+  const kind = classifyErr(r.status, r.err);
+  if (kind === 'key'){ const e = new Error('key'); e.kind = 'key'; throw e; }
+  coolModel(model, kind);
+  const e = new Error('transcribe'); e.kind = kind; throw e;
+}
+
+/* ---- amount parsing safety net (Persian words → digits) ---- */
+const WNUM = {'یک':'1','دو':'2','سه':'3','چهار':'4','پنج':'5','شش':'6','هفت':'7','هشت':'8','نه':'9','ده':'10','بیست':'20','سی':'30','چهل':'40','پنجاه':'50','شصت':'60','هفتاد':'70','هشتاد':'80','نود':'90','صد':'100','دویست':'200','سیصد':'300','چهارصد':'400','پانصد':'500','ششصد':'600','هفتصد':'700','هشتصد':'800','نهصد':'900'};
+const WNUM_KEYS = Object.keys(WNUM).sort((a, b) => b.length - a.length);
+function parseAmount(v){
+  if (typeof v === 'number') return isFinite(v) ? v : 0;
+  let s = toEn(String(v ?? '')).replace(/[،,٬]/g, '').replace(/٫/g, '.').replace(/\u200c/g, ' ').trim();
+  if (!s) return 0;
+  s = s.replace(/و\s*نیم/g, '.5').replace(/نیم/g, '0.5');
+  WNUM_KEYS.forEach(w => { s = s.split(w).join(WNUM[w]); });
+  const MULT = { 'هزار':1e3, 'میلیون':1e6, 'میلیارد':1e9 };
+  let m = s.match(/(\d+(?:\.\d+)?)\s*و\s*(\d+(?:\.\d+)?)\s*(هزار|میلیون|میلیارد)/);
+  if (m) return (parseFloat(m[1]) + parseFloat(m[2])) * MULT[m[3]];
+  m = s.match(/(\d+(?:\.\d+)?)\s*(هزار|میلیون|میلیارد)/);
+  if (m) return parseFloat(m[1]) * MULT[m[2]];
+  if (/^هزار$/.test(s)) return 1000;
+  if (/^میلیون$/.test(s)) return 1e6;
+  if (/^میلیارد$/.test(s)) return 1e9;
+  return parseNum(s);
+}
+
+/* ---- local deterministic commands (zero tokens, works without key) ---- */
+function localCommand(raw){
+  const t = toEn(raw).replace(/ي/g, 'ی').replace(/ك/g, 'ک').replace(/\u200c/g, ' ').replace(/[؟?!.,،]+$/g, '').replace(/\s+/g, ' ').trim();
+  const pct = s => clamp(parseFloat(s), 0, 100);
+  let m;
+  if ((m = t.match(/^(?:واحد پول(?: رو| را)? )?(تومان|ریال)(?: کن| باشه| بشه)?$/)) || (m = t.match(/^(تومان|ریال)(?:ش)? کن$/)))
+    return { action:'set_settings', currency: m[1] === 'تومان' ? 'toman' : 'rial' };
+  if (t.match(/^(?:فاکتور(?: رو| را)? )?(رسمی|افقی)(?: کن| باشه| بشه)?$/)) return { action:'set_settings', format:'official' };
+  if (t.match(/^(?:فاکتور(?: رو| را)? )?(ساده|عمودی|عمومی)(?: کن| باشه| بشه)?$/)) return { action:'set_settings', format:'simple' };
+  if (t.match(/^پیش ?فاکتور(?: کن| باشه| بشه)?$/)) return { action:'set_settings', doc_kind:'proforma' };
+  if (t.match(/^فاکتور فروش(?: کن| باشه| بشه)?$/)) return { action:'set_settings', doc_kind:'sale' };
+  if (/^(?:خروجی|دانلود|فایل) (?:pdf|پی دی اف)$/.test(t) || /^pdf بگیر$/.test(t)) return { action:'export', export:'pdf' };
+  if (/^(?:خروجی|دانلود|فایل) png$/.test(t) || /^png بگیر$/.test(t) || /^عکس بگیر$/.test(t)) return { action:'export', export:'png' };
+  if (/^(?:خروجی|دانلود|فایل) اکسل$/.test(t) || /^اکسل بگیر$/.test(t)) return { action:'export', export:'excel' };
+  if (/^فاکتور نمونه$/.test(t) || /^نمونه(?: رو)? (?:بیار|بارگذاری|لود)$/.test(t)) return { action:'load_sample' };
+  if (/^فاکتور جدید$/.test(t) || /^(?:همه(?: رو)? )?پاک کن$/.test(t)) return { action:'clear_invoice' };
+  if ((m = t.match(/^مالیات(?: بر ارزش افزوده)?(?: رو| را)? (?:(روشن|فعال) کن|با نرخ (\d+)(?: درصد|٪)?|(\d+)(?: درصد|٪)?(?: روشن| فعال)?(?: کن)?)$/))){
+    const p = m[2] || m[3]; return { action:'set_settings', vat_enabled:true, vat_percent: p ? pct(p) : 10 };
+  }
+  if (/^مالیات(?: بر ارزش افزوده)?(?: رو| را)? (?:خاموش|غیرفعال|حذف|بردار) کن?$/.test(t) || /^بدون مالیات$/.test(t))
+    return { action:'set_settings', vat_enabled:false };
+  if ((m = t.match(/^تخفیف(?: کلی)?(?: رو| را)? (\d+(?:\.\d+)?)(?: درصد|٪)?(?: بذار| باشه| کن| اعمال کن)?$/)))
+    return { action:'set_settings', discount_percent: pct(m[1]) };
+  if (/^تخفیف(?: کلی)?(?: رو| را)? (?:حذف|بردار|صفر) کن?$/.test(t)) return { action:'set_settings', discount_percent:0 };
+  if (/^(?:کادر )?امضا(?:ها)?(?: رو)? (?:روشن|فعال) کن$/.test(t) || /^امضا(?: رو)? نشون بده$/.test(t)) return { action:'set_settings', signatures:true };
+  if (/^(?:کادر )?امضا(?:ها)?(?: رو)? (?:خاموش|غیرفعال|حذف|پنهان) کن?$/.test(t) || /^بدون امضا$/.test(t)) return { action:'set_settings', signatures:false };
+  return null;
+}
+
+/* ---- apply structured command (all logic & math in code) ---- */
+const isItemEmpty = it =>
+  !String(it.desc || '').trim() && !parseNum(it.price) && !String(it.code || '').trim() && !parseNum(it.discount) &&
+  (!String(it.qty || '').trim() || parseNum(it.qty) === 1);
+
+function currencyFactor(cmd){
+  const src = (cmd.price_currency === 'toman' || cmd.price_currency === 'rial') ? cmd.price_currency : null;
+  if (!src || src === state.currency) return { factor:1, note:'' };
+  const factor = src === 'toman' ? 10 : 0.1;
+  return { factor, note: ` مبلغ‌ها از ${src === 'toman' ? 'تومان' : 'ریال'} به ${curWord()} تبدیل شد.` };
+}
+function mapAiItem(x, factor){
+  const it = blankItem();
+  it.desc = String(x.name || '').trim();
+  const qty = has(x.qty) ? (Math.max(parseAmount(x.qty), 0) || 1) : 1;
+  it.qty = String(qty);
+  let price = null;
+  if (has(x.price)) price = parseAmount(x.price);
+  else if (has(x.total)) price = qty > 0 ? parseAmount(x.total) / qty : parseAmount(x.total);
+  if (price !== null) it.price = String(Math.max(Math.round(price * factor), 0));
+  if (has(x.unit)) it.unit = String(x.unit).trim();
+  if (has(x.code)) it.code = String(x.code).trim();
+  if (has(x.discount)) it.discount = String(Math.max(Math.round(parseAmount(x.discount) * factor), 0));
+  return it;
+}
+function applySettings(cmd, changes){
+  if (cmd.doc_kind === 'proforma' || cmd.doc_kind === 'sale'){ state.docKind = cmd.doc_kind; changes.push(cmd.doc_kind === 'proforma' ? 'پیش‌فاکتور' : 'فاکتور فروش'); }
+  if (cmd.format === 'official' || cmd.format === 'simple'){ state.type = cmd.format; changes.push(cmd.format === 'official' ? 'قالب رسمی' : 'قالب ساده'); }
+  if (cmd.currency === 'rial' || cmd.currency === 'toman'){ state.currency = cmd.currency; changes.push('واحد پول ' + (cmd.currency === 'rial' ? 'ریال' : 'تومان')); }
+  if (typeof cmd.vat_enabled === 'boolean'){ state.vat.enabled = cmd.vat_enabled; changes.push(cmd.vat_enabled ? 'مالیات فعال' : 'مالیات غیرفعال'); }
+  if (has(cmd.vat_percent)){ state.vat.rate = clamp(Math.round(parseAmount(cmd.vat_percent)), 0, 100); changes.push('نرخ مالیات ' + faDigits(state.vat.rate) + '٪'); }
+  if (has(cmd.discount_percent)){
+    const p = clamp(parseAmount(cmd.discount_percent), 0, 100);
+    state.globalDiscount.enabled = p > 0; state.globalDiscount.rate = p;
+    changes.push(p > 0 ? 'تخفیف کلی ' + faDigits(p) + '٪' : 'تخفیف کلی غیرفعال');
+  }
+  if (typeof cmd.signatures === 'boolean'){ state.showSignatures = cmd.signatures; changes.push(cmd.signatures ? 'کادر امضا فعال' : 'کادر امضا غیرفعال'); }
+}
+function applyCommand(cmd){
+  const action = cmd.action;
+  if (action === 'clarify') return { mutated:false, question: String(cmd.question || 'کمی واضح‌تر بگویید چه تغییری می‌خواهید.') };
+  if (action === 'export'){
+    const k = cmd.export === 'png' ? 'png' : cmd.export === 'excel' ? 'excel' : 'pdf';
+    if (k === 'excel') doExcelExport(); else doVisualExport(k);
+    return { mutated:false, summary: 'خروجی ' + (k === 'pdf' ? 'PDF' : k === 'png' ? 'PNG' : 'اکسل') + ' در حال آماده‌سازی است.' };
+  }
+  const snap = clone(state);
+  const changes = [];
+  let summary = '';
+  switch (action){
+    case 'create_invoice': {
+      applySettings(cmd, changes);
+      const { factor, note } = currencyFactor(cmd);
+      if (Array.isArray(cmd.items) && cmd.items.length){
+        const list = cmd.items.map(x => mapAiItem(x, factor)).filter(it => it.desc);
+        state.items = list.length ? list : [blankItem()];
+        summary = faDigits(list.length) + ' قلم در فاکتور جدید ثبت شد.' + note;
+      } else { state.items = [blankItem()]; summary = 'فاکتور جدید ساخته شد.'; }
+      if (changes.length) summary += ' (' + changes.join('، ') + ')';
+      if (has(cmd.notes)) state.notes = String(cmd.notes);
+      if (has(cmd.number)) state.meta.number = toEn(String(cmd.number)).replace(/\D/g, '');
+      break;
+    }
+    case 'add_items': {
+      if (!Array.isArray(cmd.items) || !cmd.items.length) return { mutated:false, question:'نام کالا مشخص نیست؛ چه چیزی اضافه کنم؟' };
+      const { factor, note } = currencyFactor(cmd);
+      const add = cmd.items.map(x => mapAiItem(x, factor)).filter(it => it.desc);
+      if (!add.length) return { mutated:false, question:'نام کالا مشخص نیست؛ چه چیزی اضافه کنم؟' };
+      add.forEach(nu => {
+        const idx = state.items.findIndex(isItemEmpty);
+        if (idx >= 0){ nu.id = state.items[idx].id; state.items[idx] = nu; }
+        else state.items.push(nu);
+      });
+      summary = faDigits(add.length) + ' قلم به فاکتور اضافه شد.' + note;
+      break;
+    }
+    case 'update_item': {
+      const idx = Math.round(parseAmount(cmd.item_index)) - 1;
+      if (!(idx >= 0 && idx < state.items.length)) return { mutated:false, question:'شماره قلم معتبر نیست؛ کدام قلم را تغییر دهم؟' };
+      const { factor, note } = currencyFactor(cmd);
+      const it = state.items[idx];
+      if (has(cmd.name)) it.desc = String(cmd.name).trim();
+      if (has(cmd.qty)) it.qty = String(Math.max(parseAmount(cmd.qty), 0) || 1);
+      if (has(cmd.price)) it.price = String(Math.max(Math.round(parseAmount(cmd.price) * factor), 0));
+      else if (has(cmd.total)){ const q = Math.max(parseNum(it.qty), 1); it.price = String(Math.max(Math.round(parseAmount(cmd.total) * factor / q), 0)); }
+      if (has(cmd.unit)) it.unit = String(cmd.unit).trim();
+      if (has(cmd.code)) it.code = String(cmd.code).trim();
+      if (has(cmd.discount)) it.discount = String(Math.max(Math.round(parseAmount(cmd.discount) * factor), 0));
+      summary = 'قلم ' + faDigits(idx + 1) + ' به‌روزرسانی شد.' + note;
+      break;
+    }
+    case 'remove_item': {
+      const idx = Math.round(parseAmount(cmd.item_index)) - 1;
+      if (!(idx >= 0 && idx < state.items.length)) return { mutated:false, question:'شماره قلم معتبر نیست؛ کدام قلم حذف شود؟' };
+      state.items.splice(idx, 1);
+      summary = 'قلم ' + faDigits(idx + 1) + ' حذف شد.';
+      break;
+    }
+    case 'set_settings': {
+      applySettings(cmd, changes);
+      if (!changes.length) return { mutated:false, question:'چه تنظیمی تغییر کند؟ (رسمی/ساده، پیش‌فاکتور/فروش، ریال/تومان، مالیات، تخفیف کلی، امضا)' };
+      summary = 'اعمال شد: ' + changes.join('، ') + '.';
+      break;
+    }
+    case 'set_party': {
+      const p = cmd.party === 'buyer' ? 'buyer' : 'seller';
+      const fields = ['name','phone','econ','reg','postal','city','address'];
+      let n = 0;
+      fields.forEach(f => { if (has(cmd[f])){ state[p][f] = String(cmd[f]).trim(); n++; } });
+      if (!n) return { mutated:false, question:'چه اطلاعاتی برای ' + (p === 'seller' ? 'فروشنده' : 'خریدار') + ' ثبت کنم؟' };
+      summary = 'اطلاعات ' + (p === 'seller' ? 'فروشنده' : 'خریدار') + ' به‌روزرسانی شد.';
+      if (p === 'seller' && state.type !== 'official') summary += ' (در قالب رسمی نمایش داده می‌شود)';
+      break;
+    }
+    case 'set_meta': {
+      if (has(cmd.number)) state.meta.number = toEn(String(cmd.number)).replace(/\D/g, '');
+      if (has(cmd.serial)) state.meta.serial = toEn(String(cmd.serial)).replace(/\D/g, '');
+      if (has(cmd.payment)) state.meta.payment = String(cmd.payment).trim();
+      summary = 'اطلاعات فاکتور به‌روزرسانی شد.';
+      break;
+    }
+    case 'set_notes': { state.notes = has(cmd.notes) ? String(cmd.notes) : ''; summary = state.notes ? 'توضیحات ثبت شد.' : 'توضیحات حذف شد.'; break; }
+    case 'load_sample': {
+      const keep = { docKind: state.docKind, type: state.type, currency: state.currency, tab: state.tab };
+      state = seedState(state); Object.assign(state, keep);
+      summary = 'فاکتور نمونه بارگذاری شد.';
+      break;
+    }
+    case 'clear_invoice': { const tab = state.tab; state = freshState(state); state.tab = tab; summary = 'فاکتور جدید و خالی ایجاد شد.'; break; }
+    default: return { mutated:false, question:'این درخواست را متوجه نشدم؛ واضح‌تر بگویید.' };
+  }
+  syncEditor();
+  saveSoon();
+  return { mutated:true, summary, snap };
+}
+async function sendToAssistant(text, opts = {}){
+  text = String(text || '').trim();
+  if (!text || AI.busy) return;
+  $('#aiInput').value = '';
+  aiMsg('user', esc(text), { voice: opts.voice });
+  AI.pipe = { in:0, out:0 };
+  const local = localCommand(text);
+  if (local){
+    const res = applyCommand(local);
+    if (res.question) aiMsg('bot', esc(res.question), { meta:'<span class="local">اجرای محلی · بدون توکن</span>' });
+    else aiMsg('bot', esc(res.summary), { meta:'<span class="local">اجرای محلی · بدون توکن</span>', undo: res.mutated ? () => restoreSnapshot(res.snap) : null, preview: res.mutated });
+    aiStatus('آماده — متن بنویسید یا صدا ضبط کنید');
+    return;
+  }
+  if (!AI.key){
+    aiMsg('bot', 'برای این درخواست به کلید API نیاز است. کلید Google AI Studio خود را وارد کنید؛ فقط در مرورگر شما ذخیره می‌شود.', {});
+    $('#aiKeyPanel').hidden = false; $('#aiKeyInput').focus();
+    aiStatus('کلید API وارد نشده', 'err');
+    return;
+  }
+  aiSetBusy(true);
+  const typing = aiTyping();
+  try{
+    const { cmd, model } = await runCommandModel(text);
+    typing.remove();
+    const res = applyCommand(cmd);
+    const tokens = AI.pipe.in + AI.pipe.out;
+    const meta = `${esc(model)} · ${money(tokens)} توکن`;
+    if (res.question) aiMsg('bot', esc(res.question), { meta });
+    else aiMsg('bot', esc(res.summary), { meta, undo: res.mutated ? () => restoreSnapshot(res.snap) : null, preview: res.mutated });
+    aiStatus('آماده — متن بنویسید یا صدا ضبط کنید');
+  }catch(e){
+    typing.remove();
+    let msg = 'پردازش ناموفق بود. دوباره تلاش کنید.';
+    if (e.kind === 'key'){ msg = 'کلید API نامعتبر است یا دسترسی ندارد. کلید را بررسی کنید.'; $('#aiKeyPanel').hidden = false; aiKeyRender(); }
+    else if (e.kind === 'cooldown') msg = 'همه مدل‌ها موقتاً در محدودیت هستند. حدود ' + faDigits(e.wait || 30) + ' ثانیه دیگر تلاش کنید.';
+    else if (e.kind === 'quota') msg = 'سهمیه مدل‌ها تمام شده یا محدود است. کمی بعد دوباره تلاش کنید.';
+    else if (e.kind === 'notfound') msg = 'مدل‌های در دسترس پاسخ ندادند. نام مدل‌ها یا دسترسی کلید را بررسی کنید.';
+    aiMsg('err', esc(msg), {});
+    aiStatus('خطا در پردازش', 'err');
+  }finally{ aiSetBusy(false); }
+}
+
+/* ---- voice recording ---- */
+function recMime(){
+  if (!window.MediaRecorder) return '';
+  return ['audio/webm;codecs=opus','audio/webm','audio/mp4','audio/ogg;codecs=opus'].find(m => MediaRecorder.isTypeSupported(m)) || '';
+}
+function stopTracks(){ if (AI.stream){ AI.stream.getTracks().forEach(t => t.stop()); AI.stream = null; } }
+function recUI(on){
+  AI.recording = on;
+  const mic = $('#aiMic');
+  mic.classList.toggle('recording', on);
+  mic.innerHTML = on ? icon('stop', 18) : icon('mic', 18);
+  mic.title = on ? 'پایان ضبط و ارسال' : 'ضبط صدا';
+  mic.setAttribute('aria-label', mic.title);
+}
+async function startRecording(){
+  if (AI.busy || AI.recording) return;
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder){ aiMsg('err', 'ضبط صدا در این مرورگر پشتیبانی نمی‌شود.', {}); return; }
+  if (!window.isSecureContext){ aiMsg('err', 'ضبط صدا نیاز به HTTPS (یا localhost) دارد.', {}); return; }
+  try{
+    AI.stream = await navigator.mediaDevices.getUserMedia({ audio:true });
+    const mime = recMime();
+    AI.recorder = mime ? new MediaRecorder(AI.stream, { mimeType: mime }) : new MediaRecorder(AI.stream);
+    AI.chunks = [];
+    AI.recorder.ondataavailable = e => { if (e.data && e.data.size) AI.chunks.push(e.data); };
+    AI.recorder.onstop = async () => {
+      clearInterval(AI.recTimer); clearTimeout(AI.autoStop); stopTracks(); recUI(false);
+      const blob = new Blob(AI.chunks, { type: AI.recorder.mimeType || mime || 'audio/webm' });
+      AI.chunks = [];
+      if (blob.size < 800){ aiMsg('err', 'صدایی ضبط نشد؛ دوباره تلاش کنید.', {}); aiStatus('آماده'); return; }
+      if (!AI.key){ aiMsg('bot', 'برای تبدیل صدا به متن، کلید API را وارد کنید.', {}); $('#aiKeyPanel').hidden = false; aiStatus('کلید API وارد نشده', 'err'); return; }
+      aiSetBusy(true);
+      const typing = aiTyping();
+      AI.pipe = { in:0, out:0 };
+      try{
+        const transcript = await transcribeAudio(blob);
+        typing.remove();
+        if (!transcript){ aiMsg('err', 'متنی از صدا استخراج نشد؛ واضح‌تر صحبت کنید.', {}); aiStatus('آماده'); aiSetBusy(false); return; }
+        aiSetBusy(false);
+        await sendToAssistant(transcript, { voice:true });
+      }catch(e){
+        typing.remove(); aiSetBusy(false);
+        let msg = 'تبدیل صدا ناموفق بود.';
+        if (e.kind === 'key'){ msg = 'کلید API نامعتبر است؛ کلید را بررسی کنید.'; $('#aiKeyPanel').hidden = false; aiKeyRender(); }
+        else if (e.kind === 'cooldown') msg = 'مدل تبدیل صدا در کول‌داون است؛ ' + faDigits(e.wait || 30) + ' ثانیه دیگر تلاش کنید یا متن بنویسید.';
+        else if (e.kind === 'quota') msg = 'سهمیه مدل تبدیل صدا محدود است؛ کمی بعد تلاش کنید یا متن بنویسید.';
+        else if (e.kind === 'notfound') msg = 'مدل تبدیل صدا در دسترس نیست؛ فعلاً متن بنویسید.';
+        aiMsg('err', esc(msg), {});
+        aiStatus('خطا در تبدیل صدا', 'err');
+      }
+    };
+    AI.recorder.start();
+    AI.recStart = Date.now(); recUI(true);
+    AI.recTimer = setInterval(() => {
+      const s = Math.floor((Date.now() - AI.recStart) / 1000);
+      aiStatus('ضبط صدا ' + faDigits(Math.floor(s / 60)) + ':' + faDigits(pad2(s % 60)) + ' — برای ارسال دوباره بزنید', 'rec');
+    }, 400);
+    AI.autoStop = setTimeout(() => { if (AI.recording && AI.recorder && AI.recorder.state !== 'inactive') AI.recorder.stop(); }, 60000);
+    aiStatus('ضبط صدا ۰:۰۰ — برای ارسال دوباره بزنید', 'rec');
+  }catch(e){
+    stopTracks(); recUI(false);
+    aiMsg('err', 'دسترسی به میکروفون داده نشد یا میکروفون در دسترس نیست.', {});
+    aiStatus('دسترسی میکروفون رد شد', 'err');
+  }
+}
+function stopRecording(){ if (AI.recorder && AI.recorder.state !== 'inactive') AI.recorder.stop(); }
+function initAI(){
+  aiKeyRender();
+  aiMsg('bot', 'سلام! با متن یا صدا بگویید چه فاکتوری بسازم. اگر قیمت کل را بگویید (مثلاً «۲ تا کاغذ کلاً ۴۰ هزار تومان») خودم قیمت واحد را حساب می‌کنم. فرمان‌های ساده بدون مصرف توکن و حتی بدون کلید اجرا می‌شوند.', {});
+  $('#card-ai').addEventListener('click', e => {
+    const btn = e.target.closest('[data-ai]'); if (!btn) return;
+    const a = btn.dataset.ai;
+    if (a === 'key'){ $('#aiKeyPanel').hidden = !$('#aiKeyPanel').hidden; if (!$('#aiKeyPanel').hidden) $('#aiKeyInput').focus(); }
+    else if (a === 'key-save'){
+      const k = $('#aiKeyInput').value.trim();
+      if (!k){ toast('warn', 'کلید خالی است.'); return; }
+      AI.key = k; lsSet('factoraaz.limi.ai.key', k); aiKeyRender(); toast('success', 'کلید API در مرورگر ذخیره شد.'); aiStatus('کلید ذخیره شد — آماده');
+    }
+    else if (a === 'key-clear'){ AI.key = ''; lsDel('factoraaz.limi.ai.key'); aiKeyRender(); toast('info', 'کلید API حذف شد.'); }
+    else if (a === 'collapse'){ const c = $('#card-ai'); c.classList.toggle('collapsed'); btn.classList.toggle('flip', c.classList.contains('collapsed')); }
+    else if (a === 'send'){ sendToAssistant($('#aiInput').value); }
+    else if (a === 'quick'){ sendToAssistant(btn.dataset.text); }
+    else if (a === 'mic'){ if (AI.recording) stopRecording(); else startRecording(); }
+  });
+  $('#aiInput').addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDefault(); sendToAssistant(e.target.value); } });
+}
+
+/* ================================================================
    TABS / EVENTS / INIT
    ================================================================ */
 const mqDesktop = window.matchMedia('(min-width: 1024px)');
@@ -2058,6 +2631,7 @@ function bindEvents(){
   const pane = $('#paneEdit');
   pane.addEventListener('input', handleInput);
   pane.addEventListener('keydown', e => {
+    if (e.target.closest && e.target.closest('#card-ai')) return;
     if ((e.ctrlKey || e.metaKey) && e.key === 'Enter'){ e.preventDefault(); addItem(); }
   });
 
@@ -2148,6 +2722,7 @@ function init(){
   initIcons();
   syncEditor();
   bindEvents();
+  initAI();
   layoutMode();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => renderSheet());
   window.addEventListener('load', () => { fitSheet(sheetEl); applyScale(); });
