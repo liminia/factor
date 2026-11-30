@@ -1,15 +1,16 @@
-# 🧾 LIMI Factor | فاکتور ساز لیمی
+# 🧾 LIMINI Factor | فاکتور ساز لیمی
 
 <p align="center">
-  <strong>A Simple & Professional Persian Invoice Generator</strong>
+  <strong>An AI-Powered Persian Invoice Generator</strong>
   <br/>
-  ابزار آنلاین ساخت و صدور فاکتور فروش و پیش‌فاکتور
+  ابزار هوشمند تحت وب برای ساخت و صدور فاکتور فروش و پیش‌فاکتور
 </p>
 
 <p align="center">
   <a href="https://liminia.github.io/factor/">
     <img src="https://img.shields.io/badge/🚀_Live_Demo-Open_Now-2563EB?style=for-the-badge" alt="Live Demo"/>
   </a>
+  <img src="https://img.shields.io/badge/AI-Gemini-8B5CF6?style=for-the-badge" alt="AI Powered"/>
   <img src="https://img.shields.io/badge/Language-Persian-16A34A?style=for-the-badge" alt="Language"/>
   <img src="https://img.shields.io/badge/Platform-Web-64748B?style=for-the-badge" alt="Platform"/>
 </p>
@@ -20,19 +21,101 @@
 
 **English**
 
-LIMI Factor is a free, lightweight, browser-based invoice generator designed for creating professional sales invoices and proforma invoices.
+LIMINI Factor is a free, browser-based invoice generator that combines traditional invoice creation tools with an AI-powered assistant.
 
-With support for the Jalali calendar, automatic calculations, customizable invoice details, and multiple export formats, it provides a simple and practical solution for preparing invoices without installing additional software.
+Create professional sales invoices and proforma invoices using a simple visual editor, or let the AI assistant handle the process through natural Persian text and voice commands.
 
-No registration or user account is required.
+With automatic calculations, Jalali calendar support, customizable invoice layouts, and multiple export formats, LIMINI Factor makes invoice creation faster and easier.
+
+No registration or installation is required.
 
 **فارسی**
 
-فاکتور ساز لیمی یک ابزار آنلاین، رایگان و سبک برای طراحی و صدور فاکتور فروش و پیش‌فاکتور است.
+فاکتور ساز LIMINI یک ابزار آنلاین و رایگان برای ساخت و صدور فاکتور است که امکانات معمول فاکتورسازی را با یک دستیار هوشمند ترکیب می‌کند.
 
-این ابزار با پشتیبانی از تقویم شمسی، محاسبات خودکار، امکان مدیریت جزئیات فاکتور و دریافت خروجی در قالب‌های مختلف، فرایند ساخت فاکتورهای حرفه‌ای را ساده‌تر می‌کند.
+می‌توانید فاکتور فروش و پیش‌فاکتور را به‌صورت دستی و از طریق ویرایشگر طراحی کنید یا با استفاده از دستیار هوشمند، تنها با نوشتن یا گفتن درخواست خود به زبان فارسی، فرایند ساخت و ویرایش فاکتور را انجام دهید.
 
-برای استفاده از برنامه نیازی به ثبت‌نام، ایجاد حساب کاربری یا نصب نرم‌افزار نیست.
+پشتیبانی از تاریخ شمسی، محاسبات خودکار، قالب‌های متنوع و خروجی‌های مختلف، این ابزار را به راهکاری ساده و کاربردی برای صدور فاکتور تبدیل کرده است.
+
+برای استفاده از برنامه نیازی به ثبت‌نام یا نصب نرم‌افزار نیست.
+
+## 🤖 AI Assistant | دستیار هوشمند
+
+**English**
+
+LIMINI Factor includes an AI-powered assistant that understands natural Persian instructions and can directly interact with the invoice.
+
+Instead of manually filling out every field, simply describe what you need. The assistant interprets your request and applies the changes to the invoice.
+
+**فارسی**
+
+دستیار هوشمند LIMINI امکان ساخت و مدیریت فاکتور با استفاده از دستورات متنی و صوتی فارسی را فراهم می‌کند.
+
+به‌جای وارد کردن دستی تمام اطلاعات، کافی است درخواست خود را به زبان طبیعی بنویسید یا بیان کنید. دستیار درخواست را تحلیل می‌کند و تغییرات موردنظر را مستقیماً روی فاکتور اعمال می‌کند.
+
+### ✨ AI Capabilities | قابلیت‌های دستیار
+
+| Feature | قابلیت |
+|---|---|
+| 💬 Natural Language Input | درک دستورات فارسی و زبان طبیعی |
+| 🎙️ Voice Input | ثبت درخواست از طریق صدا |
+| 🧾 Invoice Creation | ساخت فاکتور با دستور متنی یا صوتی |
+| ➕ Add Items | افزودن کالا و خدمات به فاکتور |
+| ✏️ Edit Items | ویرایش مشخصات اقلام فاکتور |
+| ➖ Remove Items | حذف اقلام فاکتور |
+| 👤 Party Information | ثبت اطلاعات فروشنده و خریدار |
+| ⚙️ Invoice Settings | تغییر تنظیمات و نوع فاکتور |
+| 💰 Currency Conversion | تغییر واحد پول و تبدیل مبالغ |
+| 🧮 Smart Calculations | تشخیص مبلغ کل و محاسبه قیمت واحد |
+| 🏷️ Discounts & VAT | تنظیم تخفیف و مالیات |
+| 📝 Invoice Notes | ثبت و ویرایش توضیحات فاکتور |
+| 📥 Export Commands | دریافت خروجی با دستور متنی |
+| ↩️ Undo Changes | بازگردانی تغییرات اعمال‌شده |
+| ⚡ Local Commands | اجرای برخی فرمان‌ها بدون مصرف توکن |
+
+### 💡 Example Commands | نمونه دستورات
+
+```text
+۳ عدد دفتر هر عدد ۲۵ هزار تومان اضافه کن
+
+۲ تا کاغذ A4 کلاً ۴۰ هزار تومان
+
+اطلاعات خریدار رو ثبت کن
+
+فاکتور رو به پیش‌فاکتور تبدیل کن
+
+۱۰ درصد تخفیف کلی اعمال کن
+
+مالیات رو با نرخ ۱۰ درصد فعال کن
+
+واحد پول رو به تومان تغییر بده
+
+قالب فاکتور رو رسمی کن
+
+قلم دوم رو حذف کن
+
+خروجی PDF بگیر
+```
+
+### 🔑 AI Setup | راه‌اندازی دستیار
+
+The AI assistant requires a Google AI Studio API key.
+
+1. Get an API key from Google AI Studio.
+2. Open the API key settings inside the assistant panel.
+3. Enter your API key and save it.
+4. Start interacting with the assistant using text or voice.
+
+**راه‌اندازی دستیار هوشمند**
+
+برای استفاده از دستیار، به کلید API سرویس Google AI Studio نیاز دارید.
+
+1. از طریق Google AI Studio یک API Key دریافت کنید.
+2. وارد تنظیمات کلید دستیار هوشمند شوید.
+3. کلید API را وارد و ذخیره کنید.
+4. درخواست‌های خود را به‌صورت متنی یا صوتی ارسال کنید.
+
+> برخی فرمان‌های ساده به‌صورت محلی اجرا می‌شوند و نیازی به ارسال درخواست به مدل هوش مصنوعی یا مصرف توکن ندارند.
 
 ## ✨ Features | امکانات
 
@@ -44,62 +127,87 @@ No registration or user account is required.
 | 📄 A4 Portrait & Landscape | قالب عمودی و افقی A4 |
 | 👤 Seller & Buyer Details | ثبت اطلاعات فروشنده و خریدار |
 | ➕ Dynamic Invoice Items | افزودن و مدیریت اقلام فاکتور |
-| 🏷️ Item Codes | ثبت کد کالا و مشخصات اقلام |
-| 💸 Item Discounts | اعمال تخفیف برای هر ردیف |
-| 🧮 Automatic Calculations | محاسبه خودکار مبالغ و جمع فاکتور |
+| 🏷️ Item Codes | ثبت کد کالا |
+| 💸 Item Discounts | تخفیف برای هر ردیف |
+| 🧮 Automatic Calculations | محاسبه خودکار مبالغ |
+| 📊 Global Discount | اعمال تخفیف کلی |
 | 💰 Rial & Toman Support | پشتیبانی از ریال و تومان |
+| 🧾 VAT Calculation | محاسبه مالیات بر ارزش افزوده |
 | 🖊️ Stamp & Signature | محل درج مهر و امضا |
 | 👀 Live Preview | پیش‌نمایش زنده فاکتور |
 | 📥 PDF Export | دریافت خروجی PDF |
 | 🖼️ PNG Export | دریافت خروجی تصویری PNG |
 | 📊 Excel Export | دریافت خروجی Excel |
 | 💾 Local Data Storage | ذخیره اطلاعات در مرورگر |
-| ↩️ Undo Function | امکان بازگردانی اطلاعات پاک‌شده |
+| ↩️ Undo & Restore | بازگردانی تغییرات و اطلاعات |
+| 📱 Responsive Interface | رابط کاربری واکنش‌گرا |
+| 🌐 Persian RTL | رابط فارسی و راست‌چین |
 
 ## 📐 Invoice Templates | قالب‌های فاکتور
 
-LIMI Factor supports different A4 layouts to fit various invoice requirements.
+LIMINI Factor provides two invoice layouts for different use cases.
 
-**قالب‌های قابل استفاده**
+**1. Simple Invoice**
 
-- A4 Portrait
-- A4 Landscape
+A clean, vertical A4 layout for everyday sales and general-purpose invoices.
+
+قالب ساده و عمودی A4 برای صدور فاکتورهای روزمره و عمومی.
+
+**2. Official Invoice**
+
+A horizontal A4 layout with structured seller and buyer information, suitable for more detailed invoices.
+
+قالب رسمی و افقی A4 با ساختار منظم‌تر برای نمایش اطلاعات فروشنده، خریدار و جزئیات فاکتور.
 
 ## 📦 Export Options | تنظیمات خروجی
 
-Export your invoices in multiple formats for printing, sharing, or further editing.
+Export your invoices in multiple formats:
 
-**English**
+**PDF**
+- Export invoices as printable PDF documents.
+- Suitable for sharing and archiving.
 
-- PDF for printing and sharing.
-- PNG for image-based sharing.
-- Excel for spreadsheet-based usage.
+**PNG**
+- Export invoices as image files.
+- Useful for sharing through messaging applications.
+
+**Excel**
+- Export invoice details into spreadsheet format.
+- Includes item information, quantities, prices, discounts, and totals.
 
 **فارسی**
 
-- خروجی PDF برای چاپ و اشتراک‌گذاری
-- خروجی PNG برای استفاده به‌صورت تصویر
-- خروجی Excel برای استفاده در صفحات گسترده
+- **PDF:** دریافت فاکتور در قالب سند قابل چاپ
+- **PNG:** دریافت نسخه تصویری فاکتور برای اشتراک‌گذاری
+- **Excel:** دریافت اطلاعات فاکتور در قالب صفحه گسترده
 
 ## 🔐 Privacy | حریم خصوصی
 
 **English**
 
-Invoice information is stored locally in the user's browser. LIMI Factor does not require registration or a user account, and invoice data is not sent to a remote account-based service.
+- No registration or user account is required.
+- Invoice information is stored locally in the browser.
+- The Google AI API key is stored in the user's browser and is not embedded in the application source code.
+- AI requests are sent directly to Google's Generative Language API.
+- AI usage statistics are maintained locally in the browser.
 
 **فارسی**
 
-اطلاعات فاکتورها به‌صورت محلی در مرورگر کاربر ذخیره می‌شوند. برای استفاده از برنامه نیازی به ثبت‌نام یا ایجاد حساب کاربری نیست و اطلاعات فاکتورها به یک سرویس حساب کاربری آنلاین ارسال نمی‌شوند.
+- برای استفاده از برنامه نیازی به ثبت‌نام نیست.
+- اطلاعات فاکتور در مرورگر کاربر ذخیره می‌شوند.
+- کلید API دستیار هوشمند در مرورگر ذخیره می‌شود و داخل کد برنامه قرار ندارد.
+- درخواست‌های هوش مصنوعی مستقیماً به API گوگل ارسال می‌شوند.
+- آمار مصرف دستیار نیز به‌صورت محلی در مرورگر نگهداری می‌شود.
 
 ## 🚀 Live Demo | نسخه آنلاین
 
-Create and manage your invoices directly in your browser — no installation required.
+Create professional invoices with a visual editor or let the AI assistant do the work for you.
 
-فاکتورهای خود را مستقیماً در مرورگر طراحی و مدیریت کنید؛ بدون نیاز به نصب نرم‌افزار.
+با ویرایشگر فاکتور بسازید یا انجام کارها را به دستیار هوشمند بسپارید.
 
 <p align="center">
   <a href="https://liminia.github.io/factor/">
-    <img src="https://img.shields.io/badge/OPEN_LIMI_FACTOR-2563EB?style=for-the-badge" alt="Open LIMI Factor"/>
+    <img src="https://img.shields.io/badge/OPEN_LIMINI_FACTOR-2563EB?style=for-the-badge" alt="Open LIMINI Factor"/>
   </a>
 </p>
 
@@ -110,10 +218,12 @@ Create and manage your invoices directly in your browser — no installation req
 - HTML5
 - CSS3
 - Vanilla JavaScript
-- Browser Storage
-- PDF Export
-- PNG Export
-- Excel Export
+- Google Gemini API
+- Web Speech / MediaRecorder APIs
+- HTML2Canvas
+- jsPDF
+- SheetJS (XLSX)
+- Browser Local Storage
 - GitHub Pages
 
 ## 👨‍💻 Author | سازنده
